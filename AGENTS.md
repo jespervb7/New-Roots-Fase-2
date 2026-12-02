@@ -21,6 +21,8 @@ The site is built with [Zensical](https://zensical.org/docs/) and published publ
 | `zensical.toml` | Site config: name, `nav`, theme, and enabled Markdown extensions. |
 | `includes/afkortingen.md` | Site-wide glossary of abbreviations, auto-appended to every page (see `includes/README.md`). |
 | `overrides/main.html` | Theme override (`custom_dir`). Renders the announcement bar from `[project.extra.announcement]` in `zensical.toml`. |
+| `overrides/partials/source-file.html` | Bottom-of-page override: "Laatst geüpdatet" plus "Bijdragers" (git authors) from `git_authors` front matter. |
+| `.mailmap` | Merges different git name/email spellings of one person, so they appear once under "Bijdragers". |
 | `overrides/partials/copyright.html` | Footer override: adds the "Cookie-instellingen" link when the cookie banner is enabled. |
 | `social-cards/` | Cache of the share-card plugin. `fonts/` (Roboto + license) is committed; `cards/` is generated and ignored. |
 | `site/` | Generated build output. Never edit by hand; it is not committed. |
@@ -99,6 +101,9 @@ There are no unit tests or linters. **A passing `uv run zensical build --clean -
   - The `revision-date` pre-commit hook (`scripts/revision_dates.py update`) sets it to today on every changed page. When it changes a file the commit stops; `git add` the page and commit again.
   - On pull requests, `.github/workflows/check-revision-dates.yml` runs `scripts/revision_dates.py check` and fails if a changed page's date doesn't match its last commit.
   - When you edit a page, update `revision_date` to today yourself if the hook isn't installed. New pages get the field from the hook; `scripts/revision_dates.py backfill` fills it for pages that lack it.
+- **"Bijdragers" (git authors)**: every page has `git_authors: ["Naam", ...]` in its front matter: the git author names (after `.mailmap`, oldest first) of everyone who committed to the page. `overrides/partials/source-file.html` shows them at the bottom of the page next to "Laatst geüpdatet". Zensical has no git-authors plugin, so `scripts/revision_dates.py` maintains this field together with `revision_date` (same hook, same PR check, same `backfill`).
+  - Only names are shown, never email addresses. When someone commits under a second name or email, add a line to `.mailmap` instead of editing pages by hand.
+  - Bots and tools (`EXCLUDED_AUTHORS` in the script, e.g. "Claude") are never listed; don't add AI agents as authors.
 
 ## Before you finish
 

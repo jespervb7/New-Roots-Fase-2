@@ -5,7 +5,8 @@ status: new
 tags:
   - Ventilatie
   - Onderhoud
-revision_date: "10 november 2026"
+revision_date: "2 december 2026"
+git_authors: ["Jesper van Beemdelust"]
 ---
 
 # Vervanging luchtfilters

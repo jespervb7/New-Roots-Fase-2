@@ -1,0 +1,5 @@
+# Merges different spellings of the same git author, so each person appears
+# once under "Bijdragers" at the bottom of a page (scripts/revision_dates.py).
+# Format: Proper Name <commit email>   (see `git help mailmap`)
+Jesper van Beemdelust <77440636+jespervb7@users.noreply.github.com>
+Jesper van Beemdelust <jespervanbeemdelust@hotmail.com>
