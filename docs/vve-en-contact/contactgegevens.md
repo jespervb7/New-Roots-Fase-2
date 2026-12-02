@@ -2,8 +2,7 @@
 tags:
   - Contact
   - VvE
-revision_date: "2 december 2026"
-git_authors: ["Jesper van Beemdelust"]
+revision_date: "11 november 2026"
 ---
 
 # Contact info

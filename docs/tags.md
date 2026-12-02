@@ -1,8 +1,7 @@
 ---
 title: Onderwerpen A-Z
 description: Alle pagina's van de site, gesorteerd op onderwerp.
-revision_date: "2 december 2026"
-git_authors: ["Jesper van Beemdelust"]
+revision_date: "10 november 2026"
 ---
 
 # Onderwerpen A-Z

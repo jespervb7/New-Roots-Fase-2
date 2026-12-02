@@ -1,8 +1,7 @@
 ---
 title: VvE & contact
 description: Wie je waarvoor benadert, en informatie over de Vereniging van Eigenaars.
-revision_date: "2 december 2026"
-git_authors: ["Jesper van Beemdelust"]
+revision_date: "11 november 2026"
 ---
 
 # VvE & contact
