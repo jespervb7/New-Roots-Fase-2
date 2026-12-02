@@ -5,7 +5,7 @@ status: new
 tags:
   - Contact
   - Onderhoud
-revision_date: "11 november 2026"
+revision_date: "3 december 2026"
 ---
 
 # Wie heeft het gebouw gebouwd?
@@ -14,9 +14,7 @@ New Roots Fase 2 is ontwikkeld door VORM en gebouwd door Bouwbedrijf Van Grunsve
 
 !!! warning "Eerst melden via de juiste weg"
 
-    Heb je een gebrek of storing? Bel dan niet meteen zelf een onderaannemer. Meld het eerst bij de aannemer (zolang de garantieperiode loopt), de beheerder of de VvE. Zie [contactgegevens](contactgegevens.md).
-
-    *Deze werkwijze is niet officieel bevestigd. Het document hieronder zegt niets over hoe je een gebrek meldt.*
+    Heb je een gebrek in je woning? Bel dan niet meteen zelf een onderaannemer, maar meld het via het serviceformulier van Van Grunsven. Hoe dat werkt, lees je op [hoe meld ik een gebrek?](gebrek-melden.md). Gaat het om een gemeenschappelijk deel van het gebouw, neem dan contact op met de beheerder of de VvE via [contactgegevens](contactgegevens.md).
 
 ## Hoofdpartijen
 
@@ -72,7 +70,7 @@ Alle gegevens op deze pagina komen uit het document "Algemene projectgegevens" v
 
 ??? question "Mijn ventilatie of verwarming doet het niet. Wie bel ik?"
 
-    Kijk eerst of je het zelf kunt oplossen. Voor de ventilatie staat dat op [luchtfilters vervangen](../mijn-woning/luchtfilters-vervangen.md), voor de thermostaat op [thermostaat in een app](../mijn-woning/thermostaat-in-app.md). Lukt het niet, meld het dan zoals beschreven in de waarschuwing bovenaan deze pagina. ICD Techniek heeft de installatie aangelegd, maar het is niet bevestigd dat je hen rechtstreeks kunt bellen.
+    Kijk eerst of je het zelf kunt oplossen. Voor de ventilatie staat dat op [luchtfilters vervangen](../mijn-woning/luchtfilters-vervangen.md), voor de thermostaat op [thermostaat in een app](../mijn-woning/thermostaat-in-app.md). Lukt het niet, meld het dan via het serviceformulier van Van Grunsven (zie [hoe meld ik een gebrek?](gebrek-melden.md)). ICD Techniek heeft de installatie aangelegd. Bij nood buiten werktijden mag je volgens Van Grunsven de installateur rechtstreeks bellen.
 
 ??? question "Waarom staan er drie architecten?"
 

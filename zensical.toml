@@ -36,6 +36,7 @@ nav = [
   { "VvE & contact" = [
     "vve-en-contact/index.md",
     { "Contactgegevens" = "vve-en-contact/contactgegevens.md" },
+    { "Gebrek melden en garantie" = "vve-en-contact/gebrek-melden.md" },
     { "Bouwpartijen en onderaannemers" = "vve-en-contact/bouwpartijen.md" },
   ] },
   { "Bijdragen" = [
@@ -210,6 +211,11 @@ tags_allowed = [
 
 [project.extra.status]
 new = "Nieuw toegevoegd"
+
+[project.plugins.git-authors]
+show_contribution = true
+sort_authors_by = "contribution"   # check the allowed values in the plugin docs
+ignore_authors = ["dependabot[bot]"]
 
 [project.markdown_extensions]
 abbr = {}
