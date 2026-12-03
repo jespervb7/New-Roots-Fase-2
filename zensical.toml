@@ -197,9 +197,12 @@ beheerder; controleer belangrijke zaken bij de genoemde bron.
 # Names only: email addresses stay hidden (the site is public). .mailmap merges
 # different spellings of the same person. Commits by tools such as Claude are
 # not counted (ignore_authors matches the commit email).
+# show_contribution adds each author's share of the page, e.g. "Naam (52%)";
+# overrides/partials/source-file.html renders it (the built-in template doesn't).
 # Needs the full git history; the deploy workflow checks out with fetch-depth: 0.
 [project.plugins.git-authors]
 show_email_address = false
+show_contribution = true
 ignore_authors = ["noreply@anthropic.com"]
 
 [project.plugins.tags]
