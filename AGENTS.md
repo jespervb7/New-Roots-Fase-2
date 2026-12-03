@@ -21,7 +21,6 @@ The site is built with [Zensical](https://zensical.org/docs/) and published publ
 | `zensical.toml` | Site config: name, `nav`, theme, and enabled Markdown extensions. |
 | `includes/afkortingen.md` | Site-wide glossary of abbreviations, auto-appended to every page (see `includes/README.md`). |
 | `overrides/main.html` | Theme override (`custom_dir`). Renders the announcement bar from `[project.extra.announcement]` in `zensical.toml`. |
-| `overrides/partials/source-file.html` | Bottom-of-page override: "Laatst geüpdatet" and "Bijdragers" with each author's percentage. |
 | `overrides/partials/copyright.html` | Footer override: adds the "Cookie-instellingen" link when the cookie banner is enabled. |
 | `social-cards/` | Cache of the share-card plugin. `fonts/` (Roboto + license) is committed; `cards/` is generated and ignored. |
 | `site/` | Generated build output. Never edit by hand; it is not committed. |
@@ -95,7 +94,6 @@ There are no unit tests or linters. **A passing `uv run zensical build --clean -
 - **Share cards** (preview images for links shared in WhatsApp etc.): `[project.plugins.social]` in `zensical.toml`. Cards use each page's `title` and `description` (fallback: `site_description`), so keep those short, clear and free of typos. The plugin's `cache_dir` is `social-cards/`: the Roboto fonts in `social-cards/fonts/` are committed on purpose so no build downloads them from Google (that download fails behind HTTPS-scanning antivirus such as Norton). Don't delete them; generated images in `social-cards/cards/` are gitignored. See `social-cards/README.md`.
 - **"Bijdragers" (git authors)**: the bottom of every page lists who committed to it, via Zensical's built-in `git-authors` plugin (`[project.plugins.git-authors]` in `zensical.toml`, Zensical ≥ 0.1.5).
   - Keep `show_email_address = false`: the site is public, so only names are shown.
-  - `show_contribution = true` shows each author's share of the page's current lines, e.g. "Naam (52%)", when a page has more than one author. The built-in template ignores this option, so `overrides/partials/source-file.html` renders it; never output `author.email` there.
   - The plugin groups authors by email, so someone who committed under two email addresses is listed twice.
   - Commits by tools (e.g. Claude, `noreply@anthropic.com`) are excluded via `ignore_authors`.
   - It needs the full git history: keep `fetch-depth: 0` on the checkout in `.github/workflows/docs.yml`.

@@ -196,12 +196,9 @@ beheerder; controleer belangrijke zaken bij de genoemde bron.
 # Git authors: "Bijdragers" at the bottom of every page, taken from git history.
 # Names only: email addresses stay hidden (the site is public). Commits by tools such as Claude are
 # not counted (ignore_authors matches the commit email).
-# show_contribution adds each author's share of the page, e.g. "Naam (52%)";
-# overrides/partials/source-file.html renders it (the built-in template doesn't).
 # Needs the full git history; the deploy workflow checks out with fetch-depth: 0.
 [project.plugins.git-authors]
 show_email_address = false
-show_contribution = true
 ignore_authors = ["noreply@anthropic.com"]
 
 [project.plugins.tags]
