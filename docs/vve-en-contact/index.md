@@ -1,7 +1,6 @@
 ---
 title: VvE & contact
 description: Wie je waarvoor benadert, en informatie over de Vereniging van Eigenaars.
-revision_date: "11 november 2026"
 ---
 
 # VvE & contact

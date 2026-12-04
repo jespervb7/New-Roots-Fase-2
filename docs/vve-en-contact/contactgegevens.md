@@ -2,7 +2,6 @@
 tags:
   - Contact
   - VvE
-revision_date: "11 november 2026"
 ---
 
 # Contact info
